@@ -1,0 +1,18 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Important: Leaflet CSS must be imported for the map to render correctly */
+@import 'leaflet/dist/leaflet.css';
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f3f4f6;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Fix for Leaflet controls z-index overlapping with custom UI */
+.leaflet-top, .leaflet-bottom {
+  z-index: 500 !important;
+}
